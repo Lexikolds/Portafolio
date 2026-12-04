@@ -45,91 +45,84 @@ export default function App() {
     {
       id: 1,
       company: 'TIVIT LATAM',
-      role: 'Agente Mesa de Ayuda',
+      role: 'Analista de Soporte TI',
       period: 'Ago. 2026 — Actualidad',
       current: true,
-      description: 'Soporte técnico remoto en entorno corporativo para la cuenta CCAF Los Héroes.',
+      description: 'Soporte técnico remoto en entorno corporativo para la cuenta CCAF Los Héroes, garantizando el cumplimiento de SLAs y la continuidad operativa de los usuarios.',
       highlights: [
-        'Gestión de Tickets y SLAs mediante JIRA y XCALLY, asegurando el cumplimiento de tiempos de respuesta y métricas de rendimiento',
-        'Administración de Identidades y Accesos: Active Directory, SAP, Microsoft 365 (Outlook, Teams, SharePoint) y CyberArk',
-        'Gestión remota y soporte a hardware/software mediante Endpoint Central',
-        'Redes y conectividad segura mediante Cisco AnyConnect VPN',
+        'Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) mediante JIRA y XCALLY',
+        'Administración de Identidades y Accesos Privilegiados: Active Directory, SAP, Microsoft 365 (Outlook, Teams, SharePoint) y CyberArk',
+        'Gestión Remota y Soporte a Hardware/Software: diagnóstico de fallas en sistemas Windows, emparejamiento de cuentas de dominio y control de equipos mediante Endpoint Central',
+        'Redes y Conectividad Segura: troubleshooting de conectividad LAN/Wi-Fi y administración de accesos remotos mediante Cisco AnyConnect VPN',
       ],
     },
     {
       id: 2,
-      company: 'Sonda / Bolsa de Comercio de Santiago',
-      role: 'Especialista TI — Infraestructura & Continuidad Operativa',
-      period: '2025 — Jul. 2026',
+      company: 'SONDA / Bolsa de Comercio de Santiago (NUAM)',
+      role: 'Especialista en Soporte Técnico',
+      period: 'Mar. 2026 — Jul. 2026',
       current: false,
-      description: 'Entorno de misión crítica y alta disponibilidad en la Bolsa de Valores (nuam).',
+      description: 'Entorno de misión crítica y alta disponibilidad en la Bolsa de Valores. Despliegue y estandarización de puestos de trabajo para operadores y personal administrativo.',
       highlights: [
-        'Administración avanzada de Active Directory: GPOs, grupos de seguridad, troubleshooting con LockoutStatus y migraciones interdominio',
-        'Despliegue y configuración de Palo Alto GlobalProtect VPN con tunelización cifrada de extremo a extremo',
-        'Soporte N2 a SEBRA HT: plataforma de negociación de renta fija transfronteriza Chile-Perú (nuam)',
-        'Criptografía SSL: implementación de certificados en Keystores para conexiones TLS/SSL cifradas',
+        'Configuración de imágenes base en estaciones de trabajo y notebooks (unión a dominio, certificados digitales, cifrado BitLocker, VPN GlobalProtect, suite Trellix, Netskope y MEM)',
+        'Aprovisionamiento y soporte del sistema bursátil SEBRA: instalación, homologación de dependencias Java/certificados y conectividad para operadores',
+        'Administración de identidades y accesos mediante Active Directory: gestión de usuarios, políticas de grupo y desbloqueos',
+        'Soporte a infraestructura legacy: mantenimiento de VMs Hyper-V con entornos Windows XP / Visual Basic 6, IP estático corporativo y recursos compartidos',
+        'Gestión de redes: diagnóstico capa física y lógica, reservas DHCP, filtrado por MAC, DNS y enrutamiento local',
       ],
     },
     {
       id: 3,
-      company: 'Gocar Ltda.',
+      company: 'SONDA / Agrosuper',
       role: 'Especialista en Soporte Técnico',
-      period: 'Dic. 2025 — 2026',
+      period: 'Feb. 2026 · 1 mes',
       current: false,
-      description: 'Soporte técnico especializado y gestión de infraestructura IT.',
+      description: 'Rol híbrido de gestión y soporte técnico centralizado para Agrosuper, asegurando la continuidad operativa de sus sucursales a nivel nacional.',
       highlights: [
-        'Soporte técnico a usuarios finales, resolución de incidencias de hardware y software',
-        'Mantenimiento preventivo y correctivo de equipos',
+        'Gestión de Servicios TI (ITSM): administración del ciclo de vida de tickets mediante Aranda Service Desk, coordinando atención para sedes regionales y cumplimiento de SLAs',
+        'Auditoría Técnica (QA): validación y control de calidad de informes técnicos de terreno',
+        'Ingeniería de Hardware & Staging: diagnóstico, mantenimiento correctivo y preparación de equipos para despliegue seguro a regiones',
+        'Reportabilidad: generación de informes de estatus y seguimiento de casos críticos para la jefatura',
       ],
     },
     {
       id: 4,
-      company: 'Sonda / Agrosuper',
-      role: 'IT Support Analyst & Operations Backup',
-      period: '2024 — 2025',
+      company: 'Banco Falabella',
+      role: 'Especialista en Soporte Técnico',
+      period: 'Ene. 2026 — Feb. 2026',
       current: false,
-      description: 'Gestión centralizada de operaciones TI para sucursales a nivel nacional.',
+      description: 'Responsable de la provisión y despliegue técnico de estaciones de trabajo en entorno bancario, garantizando que cada equipo cumpliera los estándares de conectividad y seguridad.',
       highlights: [
-        'Orquestación de incidentes y auditoría técnica de reportes de terreno mediante Aranda Service Desk',
-        'Aseguramiento de calidad (QA) en el cierre de tickets',
-        'Staging y aprovisionamiento de hardware para continuidad operativa en regiones',
+        'Aprovisionamiento de Sistemas: instalación y despliegue de imágenes corporativas personalizadas de Falabella con base de sistema operativo limpia y estandarizada',
+        'Gestión de Dominios y Redes: integración de equipos al dominio corporativo y parametrización de red local (Wi-Fi y cable)',
+        'Configuración de Software: instalación de drivers, actualizaciones de Windows y despliegue de aplicaciones críticas de negocio',
+        'Entrega y Validación con Cliente: configuración inicial de credenciales y revisión conjunta para validar el correcto funcionamiento de todos los componentes',
       ],
     },
     {
       id: 5,
-      company: 'Banco Falabella',
-      role: 'Soporte TI Microinformático',
-      period: 'Ene. 2026 — Feb. 2026',
-      current: false,
-      description: 'Provisión y despliegue técnico de estaciones de trabajo en entorno bancario.',
-      highlights: [
-        'Aprovisionamiento de imágenes corporativas Falabella e integración al dominio corporativo',
-        'Configuración de red LAN/Wi-Fi y despliegue de aplicaciones críticas de negocio',
-        'Soporte preventivo y correctivo con entrega y validación con usuario final',
-      ],
-    },
-    {
-      id: 6,
       company: 'Psys',
       role: 'Programador Jr',
       period: 'Oct. 2025 — Dic. 2025',
       current: false,
-      description: 'Desarrollo Backend Jr. con Node.js, TypeScript y tecnologías modernas.',
+      description: 'Desarrollador Backend Jr. utilizando Node.js, TypeScript y otras tecnologías para el desarrollo y mantenimiento de aplicaciones y páginas web.',
       highlights: [
-        'Creación y optimización de APIs e integración de bases de datos',
-        'Trabajo colaborativo con equipos de frontend para garantizar soluciones escalables',
+        'Creación y optimización de APIs e integración de bases de datos con buenas prácticas de programación',
+        'Trabajo colaborativo con equipos de frontend para garantizar soluciones eficientes, seguras y escalables',
+        'Participación activa en planificación de nuevos proyectos y mejora continua de procesos de desarrollo',
       ],
     },
     {
-      id: 7,
+      id: 6,
       company: 'Nexxos Chile',
       role: 'Soporte Técnico',
       period: 'Dic. 2024 — Dic. 2025',
       current: false,
-      description: 'Atención técnica a clientes internos y externos, gestión de incidencias tecnológicas.',
+      description: 'Soporte TI a clientes internos y externos, gestión de incidencias y administración de servicios tecnológicos.',
       highlights: [
-        'Gestión y resolución de tickets, administración cPanel e instalación de certificados SSL',
-        'Configuración de correos corporativos y manejo de ERP Odoo',
+        'Recepción, gestión y resolución de tickets de soporte; levantamiento de casos a instancias superiores cuando era necesario',
+        'Instalación y configuración de certificados SSL en sitios web de clientes, administración de cuentas mediante cPanel',
+        'Configuración de correos corporativos y manejo de ERP Odoo para la gestión interna y seguimiento de solicitudes',
       ],
     },
   ];
@@ -245,13 +238,13 @@ export default function App() {
           <h2 className="section__title">¿Quién soy?</h2>
           <div className="about__grid">
             <div className="about__text">
-              <p>Soy un profesional TI apasionado por la tecnología, con experiencia en infraestructura crítica, soporte avanzado y desarrollo de software. Actualmente me desempeño como Agente de Mesa de Ayuda en <strong>TIVIT LATAM</strong> para la cuenta CCAF Los Héroes, y estoy cursando <strong>Ingeniería en Informática en Duoc UC</strong>.</p>
-              <p>Mi trayectoria abarca desde la administración de identidades y redes hasta el soporte en entornos financieros de alta exigencia como la <strong>Bolsa de Comercio de Santiago</strong>, donde garanticé la continuidad operativa de plataformas de negociación transfronterizas.</p>
+              <p>Soy un profesional TI apasionado por la tecnología, con experiencia en infraestructura crítica, soporte avanzado y desarrollo de software. Actualmente me desempeño como Analista de Soporte TI en <strong>TIVIT LATAM</strong> para la cuenta CCAF Los Héroes, y estoy cursando <strong>Ingeniería en Informática en Duoc UC</strong>.</p>
+              <p>Mi trayectoria abarca desde la administración de identidades y redes hasta el soporte en entornos financieros de alta exigencia como la <strong>Bolsa de Comercio de Santiago (NUAM)</strong>, donde garanticé la continuidad operativa de plataformas de negociación transfronterizas.</p>
               <p>Combino mis habilidades técnicas con una fuerte orientación al cliente y la resolución autónoma de problemas, siempre buscando crecer y aportar valor en cada rol.</p>
             </div>
             <div className="about__cards">
               <div className="about__card">
-                <div className="about__card-num">07</div>
+                <div className="about__card-num">06</div>
                 <div className="about__card-label">Empresas donde<br/>he trabajado</div>
               </div>
               <div className="about__card">
@@ -333,7 +326,7 @@ export default function App() {
           <div className="skills__extras">
             <div className="skills__extra-label">También trabajo con</div>
             <div className="skills__tags">
-              {['Acronis', 'BeyondTrust', 'CyberArk', 'Endpoint Central', 'Aranda', 'cPanel', 'Odoo ERP', 'Palo Alto VPN', 'HTML5', 'CSS3', 'Express'].map((tag, i) => (
+              {['Acronis', 'BeyondTrust', 'CyberArk', 'Endpoint Central', 'Aranda', 'cPanel', 'Odoo ERP', 'Palo Alto VPN', 'BitLocker', 'Trellix', 'HTML5', 'CSS3'].map((tag, i) => (
                 <span key={i} className="skills__tag">{tag}</span>
               ))}
             </div>
@@ -361,11 +354,11 @@ export default function App() {
               </svg>
               <span>github.com/Lexikolds</span>
             </a>
-            <a href="tel:+56977231057" className="contact__card">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="22" height="22">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.09-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            <a href="https://linkedin.com/in/matias-villalobos" target="_blank" rel="noopener noreferrer" className="contact__card">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.37 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.57V9h3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.21 24 24 23.23 24 22.27V1.73C24 .77 23.21 0 22.22 0z"/>
               </svg>
-              <span>+569 7723 1057</span>
+              <span>linkedin.com/in/matias-villalobos</span>
             </a>
           </div>
         </div>
