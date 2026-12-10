@@ -68,6 +68,7 @@ export default function App() {
       roles: [
         {
           title: 'Especialista en Soporte Tecnico (Bolsa de comercio de Santiago NUAM)',
+          tight: [1, 4],
           period: 'mar. de 2026 - jul. de 2026 · 5 meses',
           place: 'Chile · Presencial',
           lines: [
@@ -94,6 +95,7 @@ export default function App() {
         },
         {
           title: 'Especialista en soporte Tecnico (Cliente Falabella)',
+          tight: [1, 2, 3, 4],
           period: 'ene. de 2026 - feb. de 2026 · 2 meses',
           place: 'Jornada completa · Presencial',
           lines: [
@@ -131,6 +133,7 @@ export default function App() {
       roles: [
         {
           title: 'Soporte tecnico',
+          tight: [0, 1, 2],
           period: 'dic. de 2024 - dic. de 2025 · 1 año 1 mes',
           lines: [
             'En Nexxos me desempeñé en el área de Soporte TI, brindando atención técnica a clientes internos y externos, gestionando incidencias y garantizando el correcto funcionamiento de los servicios tecnológicos.',
@@ -306,9 +309,9 @@ export default function App() {
                       <p className="tl-role__period">{r.period}</p>
                       {r.place && <p className="tl-role__period">{r.place}</p>}
                       <div className="tl-role__body">
-                        {r.lines.map((l, li) => (
-                          <p key={li} className="tl-role__line">{l}</p>
-                        ))}
+                        <p className="tl-role__text">
+                          {r.lines.map((l, li) => (li === 0 ? '' : ((r.tight || []).includes(li - 1) ? '\n' : '\n\n')) + l).join('')}
+                        </p>
                       </div>
                     </div>
                   ))}

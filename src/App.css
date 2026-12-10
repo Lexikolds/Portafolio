@@ -588,3 +588,5 @@ body {
 .tl-role__period{font-size:.85rem;color:var(--text-muted);margin:0 0 2px}
 .tl-role__body{margin-top:12px}
 .tl-role__line{font-size:.92rem;line-height:1.65;color:var(--text-muted);margin:0 0 10px}
+
+.tl-role__text{white-space:pre-line;font-size:.92rem;line-height:1.7;color:var(--text);opacity:.85;margin:0}
