@@ -45,87 +45,100 @@ export default function App() {
     {
       id: 1,
       company: 'TIVIT LATAM',
-      role: 'Analista de Soporte TI',
-      period: 'Ago. 2026 — Actualidad',
+      meta: 'Jornada completa · Región Metropolitana de Santiago, Chile · En remoto',
       current: true,
-      description: 'Soporte técnico remoto en entorno corporativo para la cuenta CCAF Los Héroes, garantizando el cumplimiento de SLAs y la continuidad operativa de los usuarios.',
-      highlights: [
-        'Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) utilizando JIRA y XCALLY. Aseguro el estricto cumplimiento de los tiempos de respuesta y métricas de rendimiento (SLA) establecidas',
-        'Administración de Identidades y Accesos Privilegiados: Gestión centralizada de usuarios, creación y configuración de cuentas de dominio, asignación de roles, permisos y restablecimiento de credenciales a través de Active Directory, SAP e infraestructura Microsoft 365 (Outlook, Teams, SharePoint). Implementación de accesos seguros y conexiones remotas a plataformas internas utilizando CyberArk',
-        'Gestión Remota y Soporte a Hardware/Software: Diagnóstico y resolución de fallas en sistemas operativos Windows, configuración de aplicaciones internas, emparejamiento de cuentas de dominio en estaciones de trabajo (PC/Laptop) y configuración de impresoras de red y periféricos. Administración y control de equipos mediante Endpoint Central, garantizando seguridad y continuidad operativa',
-        'Redes y Conectividad Segura: Troubleshooting y resolución de incidencias en conectividad de red local (LAN/Wi-Fi) y administración de entornos seguros para usuarios remotos y presenciales mediante Cisco AnyConnect VPN, validando rigurosamente las políticas de acceso',
+      roles: [
+        {
+          title: 'Analista de soporte TI',
+          period: 'ago. de 2026 - actualidad · 5 meses',
+          lines: [
+            '•Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) utilizando plataformas como JIRA y XCALLY. Aseguro el estricto cumplimiento de los tiempos de respuesta y métricas de rendimiento (SLA) establecidas.',
+            '•Administración de Identidades y Accesos Privilegiados: Gestión centralizada de usuarios, creación y configuración de cuentas de dominio, asignación de roles, permisos y restablecimiento de credenciales a través de Active Directory, SAP e infraestructura Microsoft 365 (Outlook, Teams, SharePoint). Implementación de accesos seguros y conexiones remotas a plataformas internas utilizando CyberArk.',
+            '•Gestión Remota y Soporte a Hardware/Software: Diagnóstico y resolución de fallas en sistemas operativos Windows, configuración de aplicaciones internas, emparejamiento de cuentas de dominio en estaciones de trabajo (PC/Laptop) y configuración de impresoras de red y periféricos. Administración y control de equipos mediante Endpoint Central, garantizando seguridad y continuidad operativa.',
+            '•Redes y Conectividad Segura: Troubleshooting y resolución de incidencias en conectividad de red local (LAN/Wi-Fi) y administración de entornos seguros para usuarios remotos y presenciales mediante Cisco AnyConnect VPN, validando rigurosamente las políticas de acceso.',
+          ],
+        },
       ],
     },
     {
       id: 2,
       company: 'SONDA',
-      role: 'Especialista en Soporte Técnico — Bolsa de Comercio de Santiago (NUAM)',
-      period: 'Mar. 2026 — Jul. 2026',
+      meta: '7 meses',
       current: false,
-      description: 'Despliegue y estandarización de puestos de trabajo: Configuración de imágenes base en estaciones de trabajo y notebooks corporativos (unión a dominio, certificados digitales, cifrado BitLocker, VPN GlobalProtect, suite de seguridad Trellix, Netskope y MEM).',
-      highlights: [
-        'Aprovisionamiento y soporte de software crítico: Instalación, homologación de dependencias (entornos Java/certificados) y configuración de conectividad del sistema bursátil SEBRA para operadores y personal administrativo',
-        'Administración de identidades y accesos: Gestión de usuarios, asignación de permisos, políticas de grupo y desbloqueos a través de Active Directory (AD)',
-        'Soporte a infraestructura legacy y desarrollo: Mantenimiento y resolución de incidencias en máquinas virtuales de desarrollo (Hyper-V con entornos legacy Windows XP / Visual Basic 6), asignación de direccionamiento IP estático corporativo y recursos compartidos',
-        'Gestión de redes y conectividad: Diagnóstico y pruebas de conectividad de capa física y lógica (Ethernet, reservas DHCP, filtrado/control por MAC, resolución DNS y enrutamiento local)',
-        'Soporte remoto y en terreno: Asistencia técnica remota y presencial (RDP, herramientas corporativas) coordinada con SAC Gestión y SAC Bursátil para la continuidad operativa de usuarios finales y operadores',
-        'Habilitación de puestos y Onboarding: Preparación integral de hardware (dockings, monitores, periféricos) y acompañamiento a nuevos usuarios en primer inicio de sesión, configuración de perfil y validación de accesos iniciales',
+      roles: [
+        {
+          title: 'Especialista en Soporte Tecnico (Bolsa de comercio de Santiago NUAM)',
+          period: 'mar. de 2026 - jul. de 2026 · 5 meses',
+          place: 'Chile · Presencial',
+          lines: [
+            'Despliegue y estandarización de puestos de trabajo: Configuración de imágenes base en estaciones de trabajo y notebooks corporativos (unión a dominio, certificados digitales, cifrado BitLocker, VPN GlobalProtect, suite de seguridad Trellix, Netskope y MEM).',
+            '•Aprovisionamiento y soporte de software crítico: Instalación, homologación de dependencias (entornos Java/certificados) y configuración de conectividad del sistema bursátil SEBRA para operadores y personal administrativo.',
+            'Administración de identidades y accesos: Gestión de usuarios, asignación de permisos, políticas de grupo y desbloqueos a través de Active Directory (AD).',
+            '•Soporte a infraestructura legacy y desarrollo: Mantenimiento y resolución de incidencias en máquinas virtuales de desarrollo (Hyper-V con entornos legacy Windows XP / Visual Basic 6), asignación de direccionamiento IP estático corporativo y recursos compartidos.',
+            '•Gestión de redes y conectividad: Diagnóstico y pruebas de conectividad de capa física y lógica (Ethernet, reservas DHCP, filtrado/control por MAC, resolución DNS y enrutamiento local).',
+            'Soporte remoto y en terreno: Asistencia técnica remota y presencial (RDP, herramientas corporativas) coordinada con SAC Gestión y SAC Bursátil para la continuidad operativa de usuarios finales y operadores.',
+            '•Habilitación de puestos y Onboarding: Preparación integral de hardware (dockings, monitores, periféricos) y acompañamiento a nuevos usuarios en primer inicio de sesión, configuración de perfil y validación de accesos iniciales.',
+          ],
+        },
+        {
+          title: 'Especialista en Soporte Tecnico (Cliente Agrosuper)',
+          period: 'feb. de 2026 · 1 mes',
+          lines: [
+            'Desempeñé un rol híbrido de gestión y soporte técnico centralizado para el cliente Agrosuper, asegurando la continuidad operativa de sus sucursales a nivel nacional.',
+            'Principales responsabilidades:',
+            'Gestión de Servicios TI (ITSM): Administración del ciclo de vida de tickets (incidentes y requerimientos) mediante Aranda Service Desk, coordinando la atención para sedes regionales y velando por el cumplimiento de SLAs.',
+            'Auditoría Técnica (QA): Validación y control de calidad de los informes técnicos provenientes de terreno, asegurando que las resoluciones cumplan con los estándares del proyecto antes del cierre administrativo.',
+            'Ingeniería de Hardware & Staging: Diagnóstico, mantenimiento correctivo y preparación de equipos (formateo, maquetación y configuración de imagen corporativa) para su despliegue seguro a regiones.',
+            'Reportabilidad: Generación de informes de estatus y seguimiento de casos críticos para la jefatura y la contraparte del cliente.',
+          ],
+        },
+        {
+          title: 'Especialista en soporte Tecnico (Cliente Falabella)',
+          period: 'ene. de 2026 - feb. de 2026 · 2 meses',
+          place: 'Jornada completa · Presencial',
+          lines: [
+            'En Banco Falabella, fui responsable de la provisión y despliegue técnico de estaciones de trabajo, asegurando que cada equipo cumpla con los estándares de conectividad y seguridad requeridos para la operación bancaria. Mi labor garantiza que los colaboradores cuenten con herramientas plenamente funcionales desde el primer momento.',
+            'Responsabilidades y logros técnicos:',
+            '• Aprovisionamiento de Sistemas: Instalación y despliegue de imágenes corporativas personalizadas de Falabella, asegurando una base de sistema operativo limpia y estandarizada.',
+            '• Gestión de Dominios y Redes: Configuración técnica para la integración de equipos al dominio corporativo de Falabella y parametrización de red local para garantizar la correcta conectividad inalámbrica (Wi-Fi) y por cable.',
+            '• Configuración de Software: Instalación de drivers específicos de hardware, actualizaciones de Windows y despliegue de aplicaciones críticas de negocio.',
+            '• Entrega y Validación con Cliente: Gestión del proceso de entrega final, incluyendo la configuración inicial de credenciales de usuario y una revisión conjunta con el cliente para validar el correcto funcionamiento de todos los componentes.',
+            '• Continuidad Operativa: Soporte preventivo y correctivo de hardware, resolviendo incidencias físicas y lógicas para minimizar tiempos de inactividad.',
+          ],
+        },
       ],
     },
     {
       id: 3,
-      company: 'SONDA',
-      role: 'Especialista en Soporte Técnico — Agrosuper',
-      period: 'Feb. 2026 · 1 mes',
+      company: 'Psys',
+      meta: 'Jornada completa',
       current: false,
-      description: 'Rol híbrido de gestión y soporte técnico centralizado para el cliente Agrosuper, asegurando la continuidad operativa de sus sucursales a nivel nacional.',
-      highlights: [
-        'Gestión de Servicios TI (ITSM): Administración del ciclo de vida de tickets (incidentes y requerimientos) mediante Aranda Service Desk, coordinando la atención para sedes regionales y velando por el cumplimiento de SLAs',
-        'Auditoría Técnica (QA): Validación y control de calidad de los informes técnicos provenientes de terreno, asegurando que las resoluciones cumplan con los estándares del proyecto antes del cierre administrativo',
-        'Ingeniería de Hardware & Staging: Diagnóstico, mantenimiento correctivo y preparación de equipos (formateo, maquetación y configuración de imagen corporativa) para su despliegue seguro a regiones',
-        'Reportabilidad: Generación de informes de estatus y seguimiento de casos críticos para la jefatura y la contraparte del cliente',
+      roles: [
+        {
+          title: 'Programador Jr',
+          period: 'oct. de 2025 - dic. de 2025 · 3 meses',
+          lines: [
+            'En Psys me desempeñé como Desarrollador Backend Jr., utilizando Node.js, TypeScript y otras tecnologías para el desarrollo y mantenimiento de aplicaciones y páginas web. Mi labor incluye la creación y optimización de APIs, integración de bases de datos, implementación de buenas prácticas de programación y trabajo colaborativo con equipos de frontend para garantizar soluciones eficientes, seguras y escalables. Además, participo activamente en la planificación de nuevos proyectos, la resolución de incidencias técnicas y la mejora continua de los procesos de desarrollo.',
+          ],
+        },
       ],
     },
     {
       id: 4,
-      company: 'Banco Falabella',
-      role: 'Especialista en Soporte Técnico',
-      period: 'Ene. 2026 — Feb. 2026',
-      current: false,
-      description: 'Responsable de la provisión y despliegue técnico de estaciones de trabajo, asegurando que cada equipo cumpla con los estándares de conectividad y seguridad requeridos para la operación bancaria.',
-      highlights: [
-        'Aprovisionamiento de Sistemas: Instalación y despliegue de imágenes corporativas personalizadas de Falabella, asegurando una base de sistema operativo limpia y estandarizada',
-        'Gestión de Dominios y Redes: Configuración técnica para la integración de equipos al dominio corporativo de Falabella y parametrización de red local para garantizar la correcta conectividad inalámbrica (Wi-Fi) y por cable',
-        'Configuración de Software: Instalación de drivers específicos de hardware, actualizaciones de Windows y despliegue de aplicaciones críticas de negocio',
-        'Entrega y Validación con Cliente: Gestión del proceso de entrega final, incluyendo la configuración inicial de credenciales de usuario y una revisión conjunta con el cliente para validar el correcto funcionamiento de todos los componentes',
-        'Continuidad Operativa: Soporte preventivo y correctivo de hardware, resolviendo incidencias físicas y lógicas para minimizar tiempos de inactividad',
-      ],
-    },
-    {
-      id: 5,
-      company: 'Psys',
-      role: 'Programador Jr',
-      period: 'Oct. 2025 — Dic. 2025',
-      current: false,
-      description: 'Desarrollador Backend Jr. utilizando Node.js, TypeScript y otras tecnologías para el desarrollo y mantenimiento de aplicaciones y páginas web.',
-      highlights: [
-        'Creación y optimización de APIs, integración de bases de datos, implementación de buenas prácticas de programación',
-        'Trabajo colaborativo con equipos de frontend para garantizar soluciones eficientes, seguras y escalables',
-        'Participación activa en la planificación de nuevos proyectos, la resolución de incidencias técnicas y la mejora continua de los procesos de desarrollo',
-      ],
-    },
-    {
-      id: 6,
       company: 'Nexxos Chile',
-      role: 'Soporte Técnico',
-      period: 'Dic. 2024 — Dic. 2025',
+      meta: '',
       current: false,
-      description: 'Soporte TI a clientes internos y externos, brindando atención técnica y garantizando el correcto funcionamiento de los servicios tecnológicos.',
-      highlights: [
-        'Recepción, gestión y resolución de tickets de soporte; levantamiento de casos a instancias superiores cuando era necesario',
-        'Instalación y configuración de certificados SSL en sitios web de clientes, administración de cuentas y credenciales mediante cPanel',
-        'Configuración de correos corporativos de la empresa, asegurando su correcto enlace con los servidores y dispositivos de los usuarios',
-        'Manejo del sistema ERP Odoo, apoyando la gestión interna, el seguimiento de solicitudes y la organización de procesos técnicos y administrativos',
+      roles: [
+        {
+          title: 'Soporte tecnico',
+          period: 'dic. de 2024 - dic. de 2025 · 1 año 1 mes',
+          lines: [
+            'En Nexxos me desempeñé en el área de Soporte TI, brindando atención técnica a clientes internos y externos, gestionando incidencias y garantizando el correcto funcionamiento de los servicios tecnológicos.',
+            'Entre mis principales funciones se encontraba la recepción, gestión y resolución de tickets de soporte, levantando los casos a instancias superiores cuando era necesario. También realizaba la instalación y configuración de certificados SSL en sitios web de clientes, la administración de cuentas y credenciales mediante cPanel, y la configuración de correos corporativos de la empresa, asegurando su correcto enlace con los servidores y dispositivos de los usuarios.',
+            'Además, me manejé con el sistema ERP Odoo, apoyando la gestión interna, el seguimiento de solicitudes y la organización de procesos técnicos y administrativos.',
+            'Durante mi labor, desarrollé habilidades en resolución de problemas, comunicación efectiva, soporte remoto, administración de sistemas y trabajo en equipo, contribuyendo a la eficiencia y satisfacción de los clientes y del equipo técnico.',
+          ],
+        },
       ],
     },
   ];
@@ -247,7 +260,7 @@ export default function App() {
             </div>
             <div className="about__cards">
               <div className="about__card">
-                <div className="about__card-num">06</div>
+                <div className="about__card-num">04</div>
                 <div className="about__card-label">Empresas donde<br/>he trabajado</div>
               </div>
               <div className="about__card">
@@ -283,22 +296,22 @@ export default function App() {
                   <div className="timeline__header">
                     <div>
                       <h3 className="timeline__company">{exp.company}</h3>
-                      <p className="timeline__role">{exp.role}</p>
+                      {exp.meta && <p className="timeline__role">{exp.meta}</p>}
                     </div>
-                    <div className="timeline__meta">
-                      <span className="timeline__period">{exp.period}</span>
-                      {exp.current && <span className="badge badge--active">Actual</span>}
-                    </div>
+                    {exp.current && <span className="badge badge--active">Actualidad</span>}
                   </div>
-                  <p className="timeline__desc">{exp.description}</p>
-                  <ul className="timeline__list">
-                    {exp.highlights.map((h, j) => (
-                      <li key={j} className="timeline__list-item">
-                        <span className="timeline__bullet"></span>
-                        {h}
-                      </li>
-                    ))}
-                  </ul>
+                  {exp.roles.map((r, ri) => (
+                    <div key={ri} className="tl-role">
+                      <h4 className="tl-role__title">{r.title}</h4>
+                      <p className="tl-role__period">{r.period}</p>
+                      {r.place && <p className="tl-role__period">{r.place}</p>}
+                      <div className="tl-role__body">
+                        {r.lines.map((l, li) => (
+                          <p key={li} className="tl-role__line">{l}</p>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
                 </div>
               </div>
             ))}
