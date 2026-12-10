@@ -50,39 +50,40 @@ export default function App() {
       current: true,
       description: 'Soporte técnico remoto en entorno corporativo para la cuenta CCAF Los Héroes, garantizando el cumplimiento de SLAs y la continuidad operativa de los usuarios.',
       highlights: [
-        'Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) mediante JIRA y XCALLY',
-        'Administración de Identidades y Accesos Privilegiados: Active Directory, SAP, Microsoft 365 (Outlook, Teams, SharePoint) y CyberArk',
-        'Gestión Remota y Soporte a Hardware/Software: diagnóstico de fallas en sistemas Windows, emparejamiento de cuentas de dominio y control de equipos mediante Endpoint Central',
-        'Redes y Conectividad Segura: troubleshooting de conectividad LAN/Wi-Fi y administración de accesos remotos mediante Cisco AnyConnect VPN',
+        'Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) utilizando JIRA y XCALLY. Aseguro el estricto cumplimiento de los tiempos de respuesta y métricas de rendimiento (SLA) establecidas',
+        'Administración de Identidades y Accesos Privilegiados: Gestión centralizada de usuarios, creación y configuración de cuentas de dominio, asignación de roles, permisos y restablecimiento de credenciales a través de Active Directory, SAP e infraestructura Microsoft 365 (Outlook, Teams, SharePoint). Implementación de accesos seguros y conexiones remotas a plataformas internas utilizando CyberArk',
+        'Gestión Remota y Soporte a Hardware/Software: Diagnóstico y resolución de fallas en sistemas operativos Windows, configuración de aplicaciones internas, emparejamiento de cuentas de dominio en estaciones de trabajo (PC/Laptop) y configuración de impresoras de red y periféricos. Administración y control de equipos mediante Endpoint Central, garantizando seguridad y continuidad operativa',
+        'Redes y Conectividad Segura: Troubleshooting y resolución de incidencias en conectividad de red local (LAN/Wi-Fi) y administración de entornos seguros para usuarios remotos y presenciales mediante Cisco AnyConnect VPN, validando rigurosamente las políticas de acceso',
       ],
     },
     {
       id: 2,
-      company: 'SONDA / Bolsa de Comercio de Santiago (NUAM)',
-      role: 'Especialista en Soporte Técnico',
+      company: 'SONDA',
+      role: 'Especialista en Soporte Técnico — Bolsa de Comercio de Santiago (NUAM)',
       period: 'Mar. 2026 — Jul. 2026',
       current: false,
-      description: 'Entorno de misión crítica y alta disponibilidad en la Bolsa de Valores. Despliegue y estandarización de puestos de trabajo para operadores y personal administrativo.',
+      description: 'Despliegue y estandarización de puestos de trabajo: Configuración de imágenes base en estaciones de trabajo y notebooks corporativos (unión a dominio, certificados digitales, cifrado BitLocker, VPN GlobalProtect, suite de seguridad Trellix, Netskope y MEM).',
       highlights: [
-        'Configuración de imágenes base en estaciones de trabajo y notebooks (unión a dominio, certificados digitales, cifrado BitLocker, VPN GlobalProtect, suite Trellix, Netskope y MEM)',
-        'Aprovisionamiento y soporte del sistema bursátil SEBRA: instalación, homologación de dependencias Java/certificados y conectividad para operadores',
-        'Administración de identidades y accesos mediante Active Directory: gestión de usuarios, políticas de grupo y desbloqueos',
-        'Soporte a infraestructura legacy: mantenimiento de VMs Hyper-V con entornos Windows XP / Visual Basic 6, IP estático corporativo y recursos compartidos',
-        'Gestión de redes: diagnóstico capa física y lógica, reservas DHCP, filtrado por MAC, DNS y enrutamiento local',
+        'Aprovisionamiento y soporte de software crítico: Instalación, homologación de dependencias (entornos Java/certificados) y configuración de conectividad del sistema bursátil SEBRA para operadores y personal administrativo',
+        'Administración de identidades y accesos: Gestión de usuarios, asignación de permisos, políticas de grupo y desbloqueos a través de Active Directory (AD)',
+        'Soporte a infraestructura legacy y desarrollo: Mantenimiento y resolución de incidencias en máquinas virtuales de desarrollo (Hyper-V con entornos legacy Windows XP / Visual Basic 6), asignación de direccionamiento IP estático corporativo y recursos compartidos',
+        'Gestión de redes y conectividad: Diagnóstico y pruebas de conectividad de capa física y lógica (Ethernet, reservas DHCP, filtrado/control por MAC, resolución DNS y enrutamiento local)',
+        'Soporte remoto y en terreno: Asistencia técnica remota y presencial (RDP, herramientas corporativas) coordinada con SAC Gestión y SAC Bursátil para la continuidad operativa de usuarios finales y operadores',
+        'Habilitación de puestos y Onboarding: Preparación integral de hardware (dockings, monitores, periféricos) y acompañamiento a nuevos usuarios en primer inicio de sesión, configuración de perfil y validación de accesos iniciales',
       ],
     },
     {
       id: 3,
-      company: 'SONDA / Agrosuper',
-      role: 'Especialista en Soporte Técnico',
+      company: 'SONDA',
+      role: 'Especialista en Soporte Técnico — Agrosuper',
       period: 'Feb. 2026 · 1 mes',
       current: false,
-      description: 'Rol híbrido de gestión y soporte técnico centralizado para Agrosuper, asegurando la continuidad operativa de sus sucursales a nivel nacional.',
+      description: 'Rol híbrido de gestión y soporte técnico centralizado para el cliente Agrosuper, asegurando la continuidad operativa de sus sucursales a nivel nacional.',
       highlights: [
-        'Gestión de Servicios TI (ITSM): administración del ciclo de vida de tickets mediante Aranda Service Desk, coordinando atención para sedes regionales y cumplimiento de SLAs',
-        'Auditoría Técnica (QA): validación y control de calidad de informes técnicos de terreno',
-        'Ingeniería de Hardware & Staging: diagnóstico, mantenimiento correctivo y preparación de equipos para despliegue seguro a regiones',
-        'Reportabilidad: generación de informes de estatus y seguimiento de casos críticos para la jefatura',
+        'Gestión de Servicios TI (ITSM): Administración del ciclo de vida de tickets (incidentes y requerimientos) mediante Aranda Service Desk, coordinando la atención para sedes regionales y velando por el cumplimiento de SLAs',
+        'Auditoría Técnica (QA): Validación y control de calidad de los informes técnicos provenientes de terreno, asegurando que las resoluciones cumplan con los estándares del proyecto antes del cierre administrativo',
+        'Ingeniería de Hardware & Staging: Diagnóstico, mantenimiento correctivo y preparación de equipos (formateo, maquetación y configuración de imagen corporativa) para su despliegue seguro a regiones',
+        'Reportabilidad: Generación de informes de estatus y seguimiento de casos críticos para la jefatura y la contraparte del cliente',
       ],
     },
     {
@@ -91,12 +92,13 @@ export default function App() {
       role: 'Especialista en Soporte Técnico',
       period: 'Ene. 2026 — Feb. 2026',
       current: false,
-      description: 'Responsable de la provisión y despliegue técnico de estaciones de trabajo en entorno bancario, garantizando que cada equipo cumpliera los estándares de conectividad y seguridad.',
+      description: 'Responsable de la provisión y despliegue técnico de estaciones de trabajo, asegurando que cada equipo cumpla con los estándares de conectividad y seguridad requeridos para la operación bancaria.',
       highlights: [
-        'Aprovisionamiento de Sistemas: instalación y despliegue de imágenes corporativas personalizadas de Falabella con base de sistema operativo limpia y estandarizada',
-        'Gestión de Dominios y Redes: integración de equipos al dominio corporativo y parametrización de red local (Wi-Fi y cable)',
-        'Configuración de Software: instalación de drivers, actualizaciones de Windows y despliegue de aplicaciones críticas de negocio',
-        'Entrega y Validación con Cliente: configuración inicial de credenciales y revisión conjunta para validar el correcto funcionamiento de todos los componentes',
+        'Aprovisionamiento de Sistemas: Instalación y despliegue de imágenes corporativas personalizadas de Falabella, asegurando una base de sistema operativo limpia y estandarizada',
+        'Gestión de Dominios y Redes: Configuración técnica para la integración de equipos al dominio corporativo de Falabella y parametrización de red local para garantizar la correcta conectividad inalámbrica (Wi-Fi) y por cable',
+        'Configuración de Software: Instalación de drivers específicos de hardware, actualizaciones de Windows y despliegue de aplicaciones críticas de negocio',
+        'Entrega y Validación con Cliente: Gestión del proceso de entrega final, incluyendo la configuración inicial de credenciales de usuario y una revisión conjunta con el cliente para validar el correcto funcionamiento de todos los componentes',
+        'Continuidad Operativa: Soporte preventivo y correctivo de hardware, resolviendo incidencias físicas y lógicas para minimizar tiempos de inactividad',
       ],
     },
     {
@@ -107,9 +109,9 @@ export default function App() {
       current: false,
       description: 'Desarrollador Backend Jr. utilizando Node.js, TypeScript y otras tecnologías para el desarrollo y mantenimiento de aplicaciones y páginas web.',
       highlights: [
-        'Creación y optimización de APIs e integración de bases de datos con buenas prácticas de programación',
+        'Creación y optimización de APIs, integración de bases de datos, implementación de buenas prácticas de programación',
         'Trabajo colaborativo con equipos de frontend para garantizar soluciones eficientes, seguras y escalables',
-        'Participación activa en planificación de nuevos proyectos y mejora continua de procesos de desarrollo',
+        'Participación activa en la planificación de nuevos proyectos, la resolución de incidencias técnicas y la mejora continua de los procesos de desarrollo',
       ],
     },
     {
@@ -118,11 +120,12 @@ export default function App() {
       role: 'Soporte Técnico',
       period: 'Dic. 2024 — Dic. 2025',
       current: false,
-      description: 'Soporte TI a clientes internos y externos, gestión de incidencias y administración de servicios tecnológicos.',
+      description: 'Soporte TI a clientes internos y externos, brindando atención técnica y garantizando el correcto funcionamiento de los servicios tecnológicos.',
       highlights: [
         'Recepción, gestión y resolución de tickets de soporte; levantamiento de casos a instancias superiores cuando era necesario',
-        'Instalación y configuración de certificados SSL en sitios web de clientes, administración de cuentas mediante cPanel',
-        'Configuración de correos corporativos y manejo de ERP Odoo para la gestión interna y seguimiento de solicitudes',
+        'Instalación y configuración de certificados SSL en sitios web de clientes, administración de cuentas y credenciales mediante cPanel',
+        'Configuración de correos corporativos de la empresa, asegurando su correcto enlace con los servidores y dispositivos de los usuarios',
+        'Manejo del sistema ERP Odoo, apoyando la gestión interna, el seguimiento de solicitudes y la organización de procesos técnicos y administrativos',
       ],
     },
   ];
@@ -326,7 +329,7 @@ export default function App() {
           <div className="skills__extras">
             <div className="skills__extra-label">También trabajo con</div>
             <div className="skills__tags">
-              {['Acronis', 'BeyondTrust', 'CyberArk', 'Endpoint Central', 'Aranda', 'cPanel', 'Odoo ERP', 'Palo Alto VPN', 'BitLocker', 'Trellix', 'HTML5', 'CSS3'].map((tag, i) => (
+              {['Acronis', 'BeyondTrust', 'CyberArk', 'Endpoint Central', 'Aranda', 'cPanel', 'Odoo ERP', 'Palo Alto VPN', 'BitLocker', 'Trellix', 'Netskope', 'HTML5', 'CSS3'].map((tag, i) => (
                 <span key={i} className="skills__tag">{tag}</span>
               ))}
             </div>
@@ -354,7 +357,7 @@ export default function App() {
               </svg>
               <span>github.com/Lexikolds</span>
             </a>
-            <a href="https://www.linkedin.com/in/matias-benjamin-villalobos-perez-0166a8292/" target="_blank" rel="noopener noreferrer" className="contact__card">
+            <a href="https://linkedin.com/in/matias-villalobos" target="_blank" rel="noopener noreferrer" className="contact__card">
               <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
                 <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.37 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.57V9h3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.21 24 24 23.23 24 22.27V1.73C24 .77 23.21 0 22.22 0z"/>
               </svg>
