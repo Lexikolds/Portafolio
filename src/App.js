@@ -356,9 +356,9 @@ export default function App() {
       {/* CONTACTO */}
       <section id="contacto" className="section section--alt">
         <div className="section__inner section__inner--center">
-          <div className="section__tag">— Contacto</div>
-          <h2 className="section__title">¿Hablamos?</h2>
-          <p className="contact__sub">Estoy disponible para nuevas oportunidades, proyectos freelance o simplemente conversar sobre tecnología.</p>
+          <div className="section__tag"></div>
+          <h2 className="section__title">Correo/GitHub/Linkedin</h2>
+          <p className="contact__sub"></p>
           <div className="contact__cards">
             <a href="mailto:matiasvillalobosperez02@gmail.com" className="contact__card">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" width="22" height="22">
