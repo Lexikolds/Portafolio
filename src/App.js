@@ -50,7 +50,7 @@ export default function App() {
       roles: [
         {
           title: 'Analista de soporte TI',
-          period: 'ago. de 2026 - actualidad · 5 meses',
+          period: 'ago. de 2026 - actualidad ',
           lines: [
             '•Gestión de Tickets y SLAs: Administración integral del ciclo de vida de incidencias (registro, priorización, asignación técnica, resolución y derivación) utilizando plataformas como JIRA y XCALLY. Aseguro el estricto cumplimiento de los tiempos de respuesta y métricas de rendimiento (SLA) establecidas.',
             '•Administración de Identidades y Accesos Privilegiados: Gestión centralizada de usuarios, creación y configuración de cuentas de dominio, asignación de roles, permisos y restablecimiento de credenciales a través de Active Directory, SAP e infraestructura Microsoft 365 (Outlook, Teams, SharePoint). Implementación de accesos seguros y conexiones remotas a plataformas internas utilizando CyberArk.',
@@ -128,7 +128,7 @@ export default function App() {
     {
       id: 4,
       company: 'Nexxos Chile',
-      meta: '',
+      meta: 'Jornada completa ',
       current: false,
       roles: [
         {
@@ -209,7 +209,7 @@ export default function App() {
                 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.005 2.05.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
               </svg>
             </a>
-            <a href="https://linkedin.com/in/matias-villalobos" target="_blank" rel="noopener noreferrer" className="nav__social" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/matias-benjamin-villalobos-perez-0166a8292/" target="_blank" rel="noopener noreferrer" className="nav__social" aria-label="LinkedIn">
               <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
                 <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.37 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.57V9h3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.21 24 24 23.23 24 22.27V1.73C24 .77 23.21 0 22.22 0z"/>
               </svg>
@@ -242,7 +242,7 @@ export default function App() {
           </div>
           <div className="hero__status">
             <span className="status-dot"></span>
-            Disponible para nuevas oportunidades
+            Actualmente en TIVIT LATAM
           </div>
         </div>
         <div className="hero__scroll-hint">
@@ -373,7 +373,7 @@ export default function App() {
               </svg>
               <span>github.com/Lexikolds</span>
             </a>
-            <a href="https://linkedin.com/in/matias-villalobos" target="_blank" rel="noopener noreferrer" className="contact__card">
+            <a href="https://www.linkedin.com/in/matias-benjamin-villalobos-perez-0166a8292/" target="_blank" rel="noopener noreferrer" className="contact__card">
               <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
                 <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.37 4.26 5.44v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.57V9h3.55v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.21 24 24 23.23 24 22.27V1.73C24 .77 23.21 0 22.22 0z"/>
               </svg>
